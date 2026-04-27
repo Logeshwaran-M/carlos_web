@@ -1,0 +1,6 @@
+/* Custom styles can go here, but mostly using Tailwind utility classes */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
